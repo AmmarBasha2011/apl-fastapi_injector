@@ -1,20 +1,20 @@
 {
-  "name": "fastapi_injector",
-  "package": "fastapi-injector",
-  "version": "1.0.0",
-  "title": "مكتبة fastapi_injector — مكتبة fastapi_injector للغة APL للغة APL",
-  "description": "مكتبة fastapi_injector للغة APL. كلمات عربية للغة APL تلف حزمة fastapi_injector.",
-  "entry": "fastapi_injector_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fastapi-injector"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fastapi_injector"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fastapi_injector"
+ "name": "fastapi_injector",
+ "package": "fastapi-injector",
+ "version": "1.0.0",
+ "title": "مكتبة fastapi_injector للغة APL",
+ "description": "مكتبة fastapi_injector للغة APL. كلمات عربية للغة APL تلف حزمة fastapi_injector.",
+ "entry": "fastapi_injector_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fastapi-injector"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fastapi_injector"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fastapi_injector"
 }
