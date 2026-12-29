@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة fastapi_injector للغة APL
 
 مكتبة fastapi_injector للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `fastapi_injector`.
